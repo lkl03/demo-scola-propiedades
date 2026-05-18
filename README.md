@@ -1,2 +1,7 @@
-# demo-scola-propiedades
-Demo web para Scola Propiedades — diseñada por eterlab.
+# Scola Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
